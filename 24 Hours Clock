@@ -3,11 +3,11 @@
 # Ask user for current time (0-23)
 current_time = int(input("Enter the current time (0-23): "))
 
-# Prompt user to enee=ter number of hours to wait
-wait_hours = int(input("Enter the number of hours to wait: ""))
+# Prompt user to enter number of hours to wait
+wait_hours = int(input("Enter the number of hours to wait: "))
 
 # Calculate alarm time using modulus
-alarm_time = (cxurrent_time + wait_hours) % 24
+alarm_time = (current_time + wait_hours) % 24
 
 #Display results
 print("The alarm will go off at:", alarm_time)
