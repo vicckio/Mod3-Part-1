@@ -1,0 +1,19 @@
+# Calculate total restaurant bill
+
+#Get cost of food from user
+food_charge = float(input("Enter the charge of the food: $"))
+
+# Calculate tip at 18%
+tip = food_charge * 0.18
+
+# Calculate sales tax at 7%
+sales_tax = food_charge * 0.07
+
+# Calculate total amount
+total = food_charge + tip + sales_tax
+
+# Display results
+print(f"\nFood Charge: ${food_charge:2f}")
+print(f"Tip (18%): ${tip:.2f}")
+print(f"Sales Tax (7%): ${sales_tax:.2f}")
+print(f"Total Price: ${total:.2f}")
